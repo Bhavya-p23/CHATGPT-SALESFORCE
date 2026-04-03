@@ -1,0 +1,37 @@
+<template>
+    <div class={themeClass}>
+
+        <!-- Header -->
+        <div class="header">
+            🤖 AI Assistant
+
+            <div class="actions">
+                <button onclick={handleNewChat}>New</button>
+                <button onclick={handleSaveChat}>Save</button>
+                <button onclick={toggleTheme}>🌙</button>
+            </div>
+        </div>
+
+        <!-- Chat Area -->
+        <div class="chat-box">
+            <template for:each={messages} for:item="msg">
+                <div key={msg.id} class={msg.className}>
+                    <pre>{msg.text}</pre>
+                </div>
+            </template>
+        </div>
+
+        <!-- Input -->
+        <div class="input-box">
+            <input 
+                type="text" 
+                placeholder="Ask anything..."
+                value={userInput}
+                oninput={handleChange}
+                onkeypress={handleKeyPress}
+            />
+            <button onclick={handleSend}>➤</button>
+        </div>
+
+    </div>
+</template>

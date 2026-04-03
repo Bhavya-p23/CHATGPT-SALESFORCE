@@ -1,0 +1,129 @@
+.container {
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(45deg, #5a67ff, #7f9cf5);
+    color: white;
+    padding: 16px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* CHAT AREA */
+.chat-box {
+    flex: 1;
+    padding: 12px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* USER MESSAGE */
+.user-message {
+    background: #5a67ff;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 16px 16px 0 16px;
+    align-self: flex-end;
+    max-width: 70%;
+    font-size: 14px;
+}
+
+/* AI MESSAGE */
+.ai-message {
+    background: white;
+    padding: 12px;
+    border-radius: 16px 16px 16px 0;
+    max-width: 70%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-size: 14px;
+    white-space: pre-wrap;
+}
+
+/* INPUT AREA */
+.input-box {
+    display: flex;
+    padding: 10px;
+    background: white;
+    border-top: 1px solid #ddd;
+}
+
+/* INPUT FIELD */
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+/* BUTTON */
+button {
+    margin-left: 8px;
+    background: linear-gradient(45deg, #5a67ff, #7f9cf5);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* HOVER EFFECT */
+button:hover {
+    background: linear-gradient(45deg, #4348d9, #667eea);
+}
+
+pre {
+    margin: 0;
+    white-space: pre-wrap;
+    font-family: inherit;
+}
+
+.actions {
+    float: right;
+}
+
+.actions button {
+    margin-left: 5px;
+    background: white;
+    color: #5a67ff;
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+/* DARK MODE */
+.dark {
+    background: #1e1e2f;
+    color: white;
+}
+
+.dark .chat-box {
+    background: #2a2a3b;
+}
+
+.dark .ai-message {
+    background: #3a3a4f;
+    color: white;
+}
+
+.dark input {
+    background: #2a2a3b;
+    color: white;
+    border: 1px solid #555;
+}
